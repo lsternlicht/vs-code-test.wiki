@@ -1,1 +1,1 @@
-[](vs-code-test/no_type_icon.gif)
+![no type](vs-code-test/no_type_icon.gif)
